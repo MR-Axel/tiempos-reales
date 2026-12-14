@@ -4,6 +4,8 @@ Cuánto tiempo llevó de verdad cada tarea en cada proyecto, para cotizar con da
 con intuición. Si "pagos con MercadoPago" ya se hizo en tres proyectos, el número para
 el cuarto sale del promedio de esos tres.
 
+![Demo del tablero](docs/demo.gif)
+
 ![Tablero con datos de ejemplo](docs/tablero.png)
 
 - `catalogo.md` · promedio, mínimo y máximo por tarea genérica, sumando todos los proyectos.
@@ -17,6 +19,20 @@ Los informes no llevan contenido de los chats: solo nombres de temas y números.
 queda en tu máquina. `config.json`, `manual.csv`, los informes y `tablero.html` están
 en el `.gitignore`, así que tus proyectos y tus horas no se suben aunque versiones la
 carpeta.
+
+## Capturas
+
+![Tareas](docs/screenshots/tareas.png)
+*Tareas: promedio, mínimo y máximo de horas, con filtros por tipo y confianza.*
+
+![Cotizador](docs/screenshots/cotizador.png)
+*Cotizador: horas editables, colchón por tipo de trabajo y costo final.*
+
+![Para compartir](docs/screenshots/compartir.png)
+*Hoja para compartir la estimación, sin datos internos.*
+
+![Proyectos](docs/screenshots/proyectos.png)
+*Proyectos: horas medidas y estimadas, costo y período.*
 
 ## Arrancar
 
